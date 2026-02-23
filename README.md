@@ -1,1 +1,4 @@
-# File-organiser.py
+This project is used to automatically arrange the files in a selected folder into different subfolders based on their file types such as images, documents, audio, videos and programs.
+Normally, when many files are stored in a single folder, it becomes difficult to search and manage them. So this system helps to organise the files in a proper structure without doing it manually.
+In this project, Python programming language is used. The os module is used to access the folder and list the files present in it. The shutil module is used to move the files from one location to another. The program checks the extension of each file and moves it into the corresponding folder. If the file type is not recognised, it will be moved to the “Others” folder.
+This reduces human effort, saves time and keeps the system clean and well organised. The project can be used for organising Downloads, Documents or any user-selected directory.
