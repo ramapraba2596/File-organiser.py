@@ -1,4 +1,36 @@
-This project is used to automatically arrange the files in a selected folder into different subfolders based on their file types such as images, documents, audio, videos and programs.
-Normally, when many files are stored in a single folder, it becomes difficult to search and manage them. So this system helps to organise the files in a proper structure without doing it manually.
-In this project, Python programming language is used. The os module is used to access the folder and list the files present in it. The shutil module is used to move the files from one location to another. The program checks the extension of each file and moves it into the corresponding folder. If the file type is not recognised, it will be moved to the “Others” folder.
-This reduces human effort, saves time and keeps the system clean and well organised. The project can be used for organising Downloads, Documents or any user-selected directory.
+📂 File Organizer Script
+
+This project is a simple automation script that organizes files in a folder based on their file types. It helps in keeping directories clean and well-structured by automatically sorting files into categorized folders.
+
+The script scans all files in a specified directory and moves them into separate folders such as Images, Documents, Videos, Audio, Programs, and Others based on their file extensions.
+
+If the required folders do not exist, the program creates them automatically. Files that do not match any predefined category are moved into an "Others" folder.
+
+🔧 Technologies Used
+
+- Python
+- OS Module
+- Shutil Module
+
+📁 Input
+
+- A folder path containing mixed files
+
+🎯 Key Features
+
+- Automatic file organization
+- Categorization based on file extensions
+- Creates folders if not already present
+- Handles unknown file types using “Others” category
+- Simple and efficient file management
+
+🚀 How It Works
+
+1. Specify the folder path to organize
+2. Run the script
+3. Files are automatically sorted into respective folders
+
+This project demonstrates how automation can simplify file management and improve productivity by reducing manual effort.
+
+
+AUTHOR: K. RAMAPRABA 
